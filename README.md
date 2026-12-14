@@ -4,7 +4,7 @@
 
 Software engineer (Universidad de Extremadura) with a Master's in Artificial Intelligence (UNIR). I build full stack applications with Python and React and work on applied AI: computer vision, LLMs and machine learning. First author of a peer-reviewed article in *SoftwareX* (Elsevier).
 
-📍 Badajoz, Spain · 📧 pablonateram@gmail.com · 💼 [LinkedIn](https://www.linkedin.com/in/pablo-natera-mu%C3%B1oz) · 🇪🇸 Spanish (native) · 🇬🇧 English (B1–B2)
+📍 Badajoz, Spain · 📧 pablonateram@gmail.com · 💼 [LinkedIn](https://www.linkedin.com/in/pablo-natera-mu%C3%B1oz) · 🗣️ Spanish (native), English (B1–B2)
 
 ### 🚀 Featured projects
 
@@ -39,4 +39,4 @@ Software engineer (Universidad de Extremadura) with a Master's in Artificial Int
 
 ---
 
-🇪🇸 *Ingeniero de Software con Máster en IA. Desarrollo full stack con Python y React e IA aplicada (visión por computador, LLMs). Busco mi primer puesto como desarrollador junior: escríbeme a pablonateram@gmail.com.*
+*Ingeniero de Software con Máster en IA. Desarrollo full stack con Python y React e IA aplicada (visión por computador, LLMs). Busco mi primer puesto como desarrollador junior: escríbeme a pablonateram@gmail.com.*
